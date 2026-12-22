@@ -4,12 +4,12 @@
 These are all the resulting music tracks I made!
 
 Here's a directory tree for you to quickly parse:
-. portfolio-site-music.git/
-. > 2026-Godot-Project/
-.   > Sonic_Menu_Version_Final.mp3
-.   > Sonic_Menu_Main.mp3
-.   > Sonic_Menu_Options.mp3
-.   > Sonic_Menu_Saves.mp3
+portfolio-site-music.git/
+└─2026-Godot-Project/
+  ├─Sonic_Menu_Version_Final.mp3
+  ├─Sonic_Menu_Main.mp3
+  ├─Sonic_Menu_Options.mp3
+  └─Sonic_Menu_Saves.mp3
 
 ---
 ## Descriptions:
