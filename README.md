@@ -1,6 +1,6 @@
 ## Music tracks
 
-## Hov to download for newcomers
+## How to download for newcomers
 
 To access files, you can either:
  1. Click on "portfolio-site-external-storage" near the top of this page, and then clicking on the top-right "Code" button and downloading the .zip file to get everything in here, *or*
