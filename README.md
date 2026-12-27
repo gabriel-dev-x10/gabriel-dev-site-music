@@ -3,8 +3,8 @@
 ## How to download for newcomers
 
 To access files, you can either:
- 1. Click on "portfolio-site-external-storage" near the top of this page, and then clicking on the top-right "Code" button and downloading the .zip file to get everything in here, *or*
- 2. Click around in the in-browser on the either near the top of the page, or the left of your window to find specific files.
+ 1. Click on "gabriel-dev-site-music" near the top of this page (to make sure that you're looking at https://github.com/gabriel-dev-x10/gabriel-dev-site-music), and then clicking on the top-right "Code" button and downloading the .zip file to get everything in here, *or*
+ 2. Click around in the in-browser file explorer on the either near the top of the page, or the left of your window to find specific files to inspect and download.
 
 I'll include a better tutorial on how to download this later (with visuals).
 
